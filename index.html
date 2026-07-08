@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Store - Portada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR CON LOGO Y CARRITO -->
+    <nav class="navbar">
+        <div class="logo">BLUE STORE</div>
+        <div class="cart-icon"></div>
+    </nav>
+
+    <!-- SECCIÓN PRINCIPAL (HERO) -->
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1>BLUE STORE</h1>
+            <p>DISEÑOS EXCLUSIVOS QUE ACOMPAÑAN TU ESTILO</p>
+        </div>
+    </header>
+
+    <!-- BOTÓN DE CONDUCCIÓN CENTRAL (MENÚ DE ACCESO RÁPIDO) -->
+    <section class="menu-central-container">
+        <div class="menu-central">
+            <a href="index.html" class="menu-item active">Inicio</a>
+            <a href="catalogo.html" class="menu-item">Catálogo</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE PRODUCTOS DESTACADOS -->
+    <main style="max-width: 1200px; margin: 60px auto 40px auto; padding: 0 20px; font-family: sans-serif;">
+        
+        <h2 style="text-align: center; color: #001f3f; margin-bottom: 40px; font-size: 28px; letter-spacing: 1px;">
+            DESTACADOS 
+        </h2>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px;">
+
+            <!-- PRODUCTO 1: BUFANDA KNOT & KO ROSA -->
+            <div style="border: 1px solid #eeeeee; border-radius: 10px; padding: 20px; text-align: center; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.03); transition: transform 0.3s ease;">
+                <!-- ALTURA EN MANO A 300PX PARA MÁS DETALLE -->
+                <img src="ROSA.PNG" alt="BUFANDA KNOT & CO ROSA" style="width: 100%; height: 300px; border-radius: 8px; margin-bottom: 15px; object-fit: cover;">
+                <h4 style="color: #001f3f; margin: 0 0 10px 0; font-size: 18px;">BUFANDA KNOT & CO</h4>
+                <p style="font-size: 20px; font-weight: bold; color: #031cbe; margin: 0 0 20px 0;">$490</p>
+                <button style="width: 100%; background-color: #031cbe; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 15px; text-transform: uppercase;"
+                        onclick="agregarAlCarrito('KNOT & KO', 490, 'unico', 'unico')">
+                    Agregar al carrito
+                </button>
+            </div>
+
+            <!-- PRODUCTO 2: BOTELLA HORIZON -->
+            <div style="border: 1px solid #eeeeee; border-radius: 10px; padding: 20px; text-align: center; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.03); transition: transform 0.3s ease;">
+                <!-- ALTURA EN MANO A 300PX PARA ALINEAR CON LA BUFANDA -->
+                <img src="charlote2.PNG" alt="Botella Horizon" style="width: 100%; height: 300px; border-radius: 8px; margin-bottom: 15px; object-fit: cover;">
+                <h4 style="color: #001f3f; margin: 0 0 10px 0; font-size: 18px;">BOTELLA CHARLOTE 500ml</h4>
+                <p style="font-size: 20px; font-weight: bold; color: #031cbe; margin: 0 0 20px 0;">$650</p>
+                <button style="width: 100%; background-color: #031cbe; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 15px; text-transform: uppercase;"
+                        onclick="agregarAlCarrito('BOTELLA CHARLOTE 500ml', 650, 'unico', 'unico')">
+                    Agregar al carrito
+                </button>
+            </div>
+
+        </div>
+    </main>
+    
+<!-- SECCIÓN DE BENEFICIOS / CONFIANZA CORREGIDA -->
+<div style="background-color: #f4f7ff; padding: 40px 20px; border-radius: 15px; max-width: 1200px; margin: 40px auto; box-shadow: 0 4px 15px rgba(0,0,0,0.02); font-family: sans-serif; clear: both;">
+    <div style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 20px;">
+        
+        <!-- Punto 1: Envíos -->
+        <div style="flex: 1; min-width: 220px; text-align: center; padding: 10px;">
+            <div style="margin-bottom: 15px; display: flex; justify-content: center;">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0046b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="1" y="3" width="15" height="13"></rect>
+                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+            </div>
+            <h4 style="color: #001f3f; margin: 0 0 5px 0; font-size: 15px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Envíos a todo el país</h4>
+            <p style="color: #555555; margin: 0; font-size: 13px;">Rápidos y seguros</p>
+        </div>
+
+        <!-- Única línea divisora 1 -->
+        <div class="divisor-beneficio" style="width: 1px; height: 50px; background-color: #d0daf7; display: block;"></div>
+
+        <!-- Punto 2: Compra Protegida -->
+        <div style="flex: 1; min-width: 220px; text-align: center; padding: 10px;">
+            <div style="margin-bottom: 15px; display: flex; justify-content: center;">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0046b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 11 11 13 15 9"></polyline>
+                </svg>
+            </div>
+            <h4 style="color: #001f3f; margin: 0 0 5px 0; font-size: 15px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Compra Protegida</h4>
+            <p style="color: #555555; margin: 0; font-size: 13px;">Tus datos 100% seguros</p>
+        </div>
+
+        <!-- Única línea divisora 2 -->
+        <div class="divisor-beneficio" style="width: 1px; height: 50px; background-color: #d0daf7; display: block;"></div>
+
+        <!-- Punto 3: Atención Personalizada -->
+        <div style="flex: 1; min-width: 220px; text-align: center; padding: 10px;">
+            <div style="margin-bottom: 15px; display: flex; justify-content: center;">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0046b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+            </div>
+            <h4 style="color: #001f3f; margin: 0 0 5px 0; font-size: 15px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Atención Personalizada</h4>
+            <p style="color: #555555; margin: 0; font-size: 13px;">Estamos para ayudarte</p>
+        </div>
+
+    </div>
+</div>
+
+<style>
+    @media (max-width: 768px) {
+        .divisor-beneficio {
+            display: none !important;
+        }
+    }
+</style>
+
+   <!-- PIE DE PÁGINA (CONTACTO) -->
+    <footer style="text-align: center; margin-top: 80px; margin-bottom: 40px; color: #666;">
+        <p><strong>BLUE STORE</strong> - Indumentaria exclusiva diseñada para todos</p>
+        <p>@bluestoreuy</p>
+        <p>Uruguay 🇺🇾</p>
+    </footer> 
+
+    <!-- BOTÓN FLOTANTE VER CARRITO -->
+    <div id="barra-carrito-prueba" onclick="abrirPanelCarrito()" style="position: fixed; bottom: 30px; right: 30px; background-color: #031cbe; color: white; padding: 15px 25px; border-radius: 50px; cursor: pointer; z-index: 9999; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.2); font-family: sans-serif;">
+        🛒 Ver mi Carrito
+    </div>
+
+    <!-- PANEL LATERAL DEL CARRITO -->
+    <div id="panel-carrito" style="position: fixed; top: 0; right: -400px; width: 350px; height: 100%; background-color: #ffffff; box-shadow: -5px 0 15px rgba(0,0,0,0.1); z-index: 10000; transition: right 0.3s ease; display: flex; flex-direction: column; font-family: sans-serif;">
+        <div style="padding: 20px; background-color: #001f3f; color: white; display: flex; justify-content: space-between; align-items: center;">
+            <h3 style="margin: 0; font-size: 18px;">Tu Carrito</h3>
+            <span onclick="cerrarPanelCarrito()" style="cursor: pointer; font-size: 24px; font-weight: bold;">&times;</span>
+        </div>
+        <div id="contenedor-items-carrito" style="padding: 20px; flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 15px;"></div>
+        <div style="padding: 20px; border-top: 1px solid #eeeeee; background-color: #f8f9fa;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; color: #001f3f; margin-bottom: 15px;">
+                <span>Total:</span>
+                <span id="total-carrito">$0</span>
+            </div>
+            <button style="width: 100%; background-color: #031cbe; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px;" onclick="enviarPedidoWhatsApp()">
+                COMPRAR
+            </button>
+        </div>
+    </div>
+
+    <!-- LÓGICA DEL CARRITO -->
+    <script>
+        let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+        function agregarAlCarrito(nombreProducto, precio, idSelectColor, idSelectTalle) {
+            let colorElegido = "Único";
+            let talleElegido = "Único";
+
+            if (idSelectColor !== 'unico' && idSelectColor !== null) {
+                const elColor = document.getElementById(idSelectColor);
+                if (elColor) colorElegido = elColor.value;
+            }
+            
+            if (idSelectTalle !== 'unico' && idSelectTalle !== null) {
+                const elTalle = document.getElementById(idSelectTalle);
+                if (elTalle) talleElegido = elTalle.value;
+            }
+
+            const productoItem = {
+                id: Date.now(),
+                nombre: nombreProducto,
+                precio: precio,
+                color: colorElegido,
+                talle: talleElegido,
+                cantidad: 1
+            };
+
+            const productoExistente = carrito.find(item => 
+                item.nombre === productoItem.nombre && 
+                item.color === productoItem.color && 
+                item.talle === productoItem.talle
+            );
+
+            if (productoExistente) {
+                productoExistente.cantidad += 1;
+            } else {
+                carrito.push(productoItem);
+            }
+
+            localStorage.setItem('carrito', JSON.stringify(carrito));
+            actualizarPantallaCarrito();
+            alert(`¡Agregado al carrito!\n\n🛍️ ${productoItem.nombre}\n💵 Precio: $${productoItem.precio}`);
+        }
+
+        function abrirPanelCarrito() {
+            actualizarPantallaCarrito();
+            document.getElementById('panel-carrito').style.right = '0';
+        }
+
+        function cerrarPanelCarrito() {
+            document.getElementById('panel-carrito').style.right = '-400px';
+        }
+
+        function eliminarItem(idItem) {
+            carrito = carrito.filter(item => item.id !== idItem);
+            localStorage.setItem('carrito', JSON.stringify(carrito));
+            actualizarPantallaCarrito();
+        }
+
+        function actualizarPantallaCarrito() {
+            const contenedor = document.getElementById('contenedor-items-carrito');
+            const contenedorTotal = document.getElementById('total-carrito');
+            contenedor.innerHTML = '';
+            
+            if (carrito.length === 0) {
+                contenedor.innerHTML = '<p style="color: #888; text-align: center; margin-top: 30px;">Tu carrito está vacío.</p>';
+                contenedorTotal.innerText = '$0';
+                return;
+            }
+
+            let total = 0;
+            carrito.forEach(item => {
+                total += item.precio * item.cantidad;
+                const itemHtml = `
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0; padding-bottom: 10px;">
+                        <div>
+                            <h5 style="margin: 0 0 4px 0; color: #001f3f; font-size: 14px;">${item.nombre}</h5>
+                            <p style="margin: 0; font-size: 12px; color: #666;">C: ${item.color} | T: ${item.talle}</p>
+                            <p style="margin: 4px 0 0 0; font-size: 13px; font-weight: bold; color: #333;">${item.cantidad} x $${item.precio}</p>
+                        </div>
+                        <span onclick="eliminarItem(${item.id})" style="color: #ff4d4d; cursor: pointer; font-weight: bold; font-size: 16px; padding: 5px;">&times;</span>
+                    </div>
+                `;
+                contenedor.innerHTML += itemHtml;
+            });
+            contenedorTotal.innerText = '$' + total;
+        }
+
+        function enviarPedidoWhatsApp() {
+            if (carrito.length === 0) return alert("Tu carrito está vacío");
+            let mensaje = "Hola Blue Store! Me interesa comprar:\n\n";
+            let total = 0;
+            carrito.forEach(item => {
+                mensaje += `- ${item.nombre} (C: ${item.color}, T: ${item.talle}) x${item.cantidad} -> $${item.precio * item.cantidad}\n`;
+                total += item.precio * item.cantidad;
+            });
+            mensaje += `\n*Total estimado: $${total}*`;
+            window.open(`https://api.whatsapp.com/send?phone=59892305847&text=${encodeURIComponent(mensaje)}`, '_blank');
+        }
+    </script>
+
+    <!-- BOTONES FLOTANTES IZQUIERDOS (REGLA + WHATSAPP) -->
+    <div style="position: fixed; bottom: 30px; left: 30px; display: flex; flex-direction: column; gap: 15px; z-index: 9999;">
+        
+        <!-- Botón de Guía de Talles -->
+        <div onclick="abrirGuiaTalles()" style="width: 55px; height: 55px; background-color: #001f3f; border-radius: 50%; display: flex; justify-content: center; align-items: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: transform 0.2s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" title="Guía de Talles">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 19L19 5"></path>
+                <path d="M7 13l1.5 1.5"></path>
+                <path d="M9 11l1.5 1.5"></path>
+                <path d="M11 9l1.5 1.5"></path>
+                <path d="M13 7l1.5 1.5"></path>
+                <path d="M15 5l1.5 1.5"></path>
+            </svg>
+        </div>
+
+        <!-- Botón de WhatsApp -->
+        <a href="https://api.whatsapp.com/send?phone=59892305847&text=Hola%20Blue%20Store!%20Tengo%20una%20duda%20sobre%20un%20producto." target="_blank" style="width: 55px; height: 55px; background-color: #25D366; border-radius: 50%; display: flex; justify-content: center; align-items: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: transform 0.2s ease; text-decoration: none;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" title="Consultas por WhatsApp">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="#ffffff">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.4 0 11.986 0c3.193.001 6.195 1.244 8.454 3.505 2.26 2.26 3.5 5.264 3.498 8.457-.004 6.654-5.34 12-11.927 12h-.007c-2.014-.001-3.992-.508-5.741-1.472L0 24zm6.59-4.846c1.666.988 3.31 1.492 5.33 1.493 5.405 0 9.802-4.382 9.805-9.767.002-2.61-1.012-5.064-2.857-6.91-1.846-1.847-4.303-2.86-6.91-2.861-5.41 0-9.81 4.384-9.813 9.77-.001 2.06.547 3.665 1.482 5.26L2.512 21.13l4.135-1.976zm11.758-6.84c-.328-.164-1.94-.957-2.242-1.067-.302-.11-.522-.164-.742.164-.22.328-.85 1.067-1.041 1.286-.192.219-.384.246-.712.082-1.348-.674-2.214-1.181-3.1-2.704-.233-.4-.233-.655-.069-.82.148-.148.328-.383.493-.574.164-.192.22-.328.329-.547.11-.219.055-.411-.028-.574-.082-.164-.742-1.79-.984-2.373-.245-.584-.496-.504-.683-.513-.175-.01-.376-.01-.577-.01-.2 0-.527.075-.802.376-.275.3-.1.742 1.043.99 1.317.219 2.053.86 3.012 1.833.914.926 1.22 2.127.83 3.228-.39 1.1-.302 1.884-.302 1.884s-.043.438.163.63c.206.192.548.164.712.082z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- MODAL GUÍA DE TALLES -->
+    <div id="modal-talles" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.6); z-index: 100000; display: none; justify-content: center; align-items: center; opacity: 0; transition: opacity 0.3s ease;">
+        <div style="background-color: #ffffff; padding: 25px; border-radius: 12px; max-width: 600px; width: 95%; position: relative; box-shadow: 0 5px 25px rgba(0,0,0,0.3); text-align: center; font-family: sans-serif;">
+            <span onclick="cerrarGuiaTalles()" style="position: absolute; top: 12px; right: 18px; font-size: 28px; font-weight: bold; color: #888; cursor: pointer;">&times;</span>
+            <h3 style="margin-top: 0; color: #001f3f; margin-bottom: 20px;">Guía de Talles</h3>
+            <img id="imagen-tabla-talles" src="image_8ff61d.jpg" alt="Tabla de talles original" style="width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto;">
+            <p style="font-size: 13px; color: #666; margin-top: 15px; margin-bottom: 0;">Las medidas son aproximadas y pueden variar según la prenda.</p>
+        </div>
+    </div>
+
+    <!-- SCRIPTS DE MODAL -->
+    <script>
+        function abrirGuiaTalles() {
+            const modal = document.getElementById('modal-talles');
+            modal.style.display = 'flex';
+            setTimeout(() => {
+                modal.style.opacity = '1';
+            }, 10);
+        }
+
+        function cerrarGuiaTalles() {
+            const modal = document.getElementById('modal-talles');
+            modal.style.opacity = '0';
+            setTimeout(() => {
+                modal.style.display = 'none';
+            }, 300);
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal-talles');
+            if (event.target === modal) {
+                cerrarGuiaTalles();
+            }
+        }
+    </script>
+
+</body>
+</html>

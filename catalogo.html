@@ -1,0 +1,1296 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Store - Catálogo Completo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR CON LOGO Y CARRITO -->
+    <nav class="navbar">
+        <div class="logo">BLUE STORE</div>
+        <div class="cart-icon"></div>
+    </nav>
+
+   <header class="hero-section">
+        <div class="hero-content">
+            <h1>NUESTRA COLECCIÓN</h1>
+            <p>DISEÑOS EXCLUSIVOS QUE ACOMPAÑAN TU ESTILO</p>
+        </div>
+    </header>
+
+    <!-- MENÚ DE CONDUCCIÓN CENTRAL -->
+    <section class="menu-central-container">
+        <div class="menu-central">
+            <a href="index.html" class="menu-item">Inicio</a>
+            <a href="catalogo.html" class="menu-item active">Catálogo</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE FILTROS Y CATEGORÍAS -->
+    <main class="productos-section">
+        
+        <!-- Grid extendido con más variedad de indumentaria -->
+        <div class="grid-productos">
+                    
+            <!-- Producto 1: Botella Charlote -->
+            <div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <!-- 1. MOVEMOS EL BADGE AQUÍ ADENTRO Y LE DAMOS ESTILOS DE POSICIONAMIENTO -->
+            <div class="badge-nuevo" style="position: absolute; top: 10px; left: 10px; z-index: 10;">
+                Botellas
+            </div>
+                <a href="#seccion-charlote" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor" style="position: relative; overflow: hidden;">
+                        <!-- Contenedor que desliza -->
+                        <div id="carrusel-charlote" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%; height: auto;">
+                            <img src="dibujocharlote.PNG" alt="Botella Charlote Frente" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="amarilla1.PNG" alt="Botella Charlote Amarilla" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="charloterosa1.PNG" alt="Botella Charlote Rosa" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="charlotevioleta1.PNG" alt="Botella Charlote Violeta" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="charloterosa1 (1).PNG" alt="Botella Charlote Variante" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                        </div>
+                        <div style="font-size: 11px; color: #888; text-align: center; margin-top: 5px; font-family: sans-serif;">
+                            ← Desliza para ver más →
+                        </div>
+                    </div>
+                    <h3>BOTELLA CHARLOTE 500ml</h3>
+                    <p class="precio">$650</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Botella%20Charlote', '_blank')">
+                    COMPRAR
+                </button>
+            </div>
+
+            <!-- Producto 2: Botella Sport -->
+            <div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <!-- 1. MOVEMOS EL BADGE AQUÍ ADENTRO Y LE DAMOS ESTILOS DE POSICIONAMIENTO -->
+            <div class="badge-nuevo" style="position: absolute; top: 10px; left: 10px; z-index: 10;">
+                Botellas
+            </div>
+                <a href="#seccion-sport" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor" style="position: relative; overflow: hidden;">
+                        <div id="carrusel-SPORT" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%; height: auto;">
+                            <img src="dibujohorizon (2).PNG" alt="Botella Sport Principal" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="sport1.PNG" alt="Botella Sport Azul" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">               
+                            <img src="sport2.PNG" alt="Botella Sport Negra" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">               
+                        </div>
+                    </div>
+                    <h3>BOTELLA SPORT 750ml</h3>
+                    <p class="precio">$710</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Botella%20Sport', '_blank')">
+                    COMPRAR
+                </button>
+            </div>
+
+            <!-- Producto 3: Botella Horizon -->
+            <div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <!-- 1. MOVEMOS EL BADGE AQUÍ ADENTRO Y LE DAMOS ESTILOS DE POSICIONAMIENTO -->
+            <div class="badge-nuevo" style="position: absolute; top: 10px; left: 10px; z-index: 10;">
+                Botellas
+            </div>
+                <a href="#seccion-horizon" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor" style="position: relative; overflow: hidden;">
+                        <div id="carrusel-horizon" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%; height: auto;">
+                            <img src="dibujohorizon.PNG" alt="Botella Horizon Principal" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="HORIZONCELESTE1.PNG" alt="Botella Horizon Celeste" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="HORIZONVERDE1.PNG" alt="Botella Horizon Verde" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="horizonvioleta2.PNG" alt="Botella Horizon Violeta" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="horizonbeige2.PNG" alt="Botella Horizon Beige" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="horizonnegra.PNG" alt="Botella Horizon Negra" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                        </div>
+                        <div style="font-size: 11px; color: #888; text-align: center; margin-top: 5px; font-family: sans-serif;">
+                            ← Desliza para ver más →
+                        </div>
+                    </div>
+                    <h3>BOTELLA HORIZON CLASSIC 850ml</h3>
+                    <p class="precio">$790</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Botella%20Horizon', '_blank')">
+                    COMPRAR
+                </button>
+            </div>
+
+<div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%; position: relative;">
+ 
+    <div class="cartel-agotado" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 20; background-color: rgba(0,0,0,0.7); color: white; padding: 10px 20px; border-radius: 5px; font-weight: bold; pointer-events: none; letter-spacing: 1px;">
+        AGOTADO
+    </div>
+
+    <a href="#seccion-horizon-xl" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+        <div class="imagen-contenedor" style="position: relative; overflow: hidden; opacity: 0.6;"> <div id="carrusel-horizon-xl" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%; height: auto;">
+                <img src="dibujohorizon.PNG" alt="Horizon XL" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                </div>
+            <div style="font-size: 11px; color: #888; text-align: center; margin-top: 5px; font-family: sans-serif;">
+                ← Desliza para ver más →
+            </div>
+        </div>
+        <h3>BOTELLA HORIZON XL 1100ml</h3>
+        <p class="precio">$860</p>
+    </a>
+    
+    <button class="btn-comprar" style="width: 100%; background-color: #ccc; color: #666; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: not-allowed; font-size: 16px; margin-top: auto;" disabled>
+        AGOTADO
+    </button>
+</div>
+
+            <!-- Producto 5: Bufanda Knot & Co -->
+            <div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <div class="badge-nuevo">Accesorios</div>
+                <a href="#seccion-knot" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor">
+                        <span class="foto-placeholder">COLECCIÓN INVIERNO</span>
+                        <div id="carrusel-KnotCo" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%; height: auto;">
+                            <img src="bufandasdibujo1.PNG" alt="Knot&Co" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="ROSADA2.PNG" alt="Knot&CoRosada" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="MARRON.PNG" alt="Knot&CoMarron" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="GRIS.PNG" alt="Knot&CoGris" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="CELESTE.PNG" alt="Knot&CoCeleste" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                        </div>
+                    </div> 
+                    <h3>BUFANDA Knot & Co</h3>
+                    <p class="precio">$490</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Bufanda%20Knot%20%26%20Co', '_blank')">
+                    COMPRAR
+                </button>
+            </div>
+
+            <!-- Producto 6: Bufanda Wrap It -->
+            <div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <div class="badge-nuevo">Accesorios</div>
+                <a href="#seccion-wrap" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor">
+                        <span class="foto-placeholder">COLECCIÓN INVIERNO</span>
+                        <div id="carrusel-WrapIt" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%; height: auto;">
+                            <img src="bufandasdibujo1.PNG" alt="Wrap It" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="ROSA.PNG" alt="Wrap It Rosa" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                            <img src="MENTA.PNG" alt="Wrap It Menta" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                        </div>
+                    </div>
+                    <h3>BUFANDA Wrap It</h3>
+                    <p class="precio">$490</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Bufanda%20Wrap%20It', '_blank')">
+                    COMPRAR
+                </button>
+            </div>
+
+            <!-- Producto 7: Bufanda BLUE -->
+            <div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <div class="badge-nuevo">Accesorios</div>
+                <a href="#seccion-blue" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor">
+                        <span class="foto-placeholder">COLECCIÓN BLUE</span>
+                        <div id="carrusel-Blue" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%; height: auto;">
+                        <img src="bufandabluedibujo.PNG" alt="Bufanda Blue Vista 1" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                        <img src="BLUE2.PNG" alt="Bufanda Blue Vista 1" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">
+                        <img src="BLUE1.PNG" alt="Bufanda Blue Vista 2" style="width: 100%; flex-shrink: 0; scroll-snap-align: start; height: auto; border-radius: 8px; object-fit: cover;">            
+                        </div>
+                    </div>
+                    <h3>BUFANDA BLUE</h3>
+                    <p class="precio">$520</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Bufanda%20BLUE', '_blank')">
+                    COMPRAR
+                </button>
+            </div> 
+
+<div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <div class="badge-nuevo" style="position: absolute; top: 10px; left: 10px; z-index: 10; background-color: #001f3f; color: white; padding: 4px 10px; border-radius: 15px; font-size: 12px; font-weight: bold;">
+                    Moda
+                </div>
+                <a href="#seccion-remera-rose" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor" style="position: relative; overflow: hidden;">
+                        
+                        <div id="carrusel-remera-rose" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%;">
+                            
+                            <img src="botanyfrenteblanca (9).jpeg" alt="Remera Rosé Frente" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+                            <img src="botanyfrenteblanca (2).jpeg" alt="Remera Rosé Frente" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+                            <img src="botanyfrenteblanca (4).jpeg" alt="Remera Rosé Frente" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+                            <img src="botanyfrenteblanca (3).jpeg" alt="Remera Rosé Detalle" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+                            <img src="botanyfrenteblanca (7).jpeg" alt="Remera Rosé Detalle" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+
+                        </div>
+                        
+                        <div style="font-size: 11px; color: #888; text-align: center; margin-top: 5px; font-family: sans-serif;">
+                            ← Desliza para ver más →
+                        </div>
+                    </div>
+                    <h3 style="text-align: center; margin-top: 15px;">REMERA ROSÉ</h3>
+                    <p class="precio" style="text-align: center; font-size: 18px; color: #0046b5; font-weight: bold;">$790</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Remera%20Rosé', '_blank')">
+                    COMPRAR
+                </button>
+            </div>
+
+<div class="tarjeta-producto" style="display: flex; flex-direction: column; height: 100%;">
+                <div class="badge-nuevo" style="position: absolute; top: 10px; left: 10px; z-index: 10; background-color: #001f3f; color: white; padding: 4px 10px; border-radius: 15px; font-size: 12px; font-weight: bold;">
+                    Moda
+                </div>
+                <a href="#seccion-remera-botany" style="text-decoration: none; color: inherit; display: block; flex-grow: 1;">
+                    <div class="imagen-contenedor" style="position: relative; overflow: hidden;">
+                        <div id="carrusel-remera-botany" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; width: 100%;">
+                            
+                            <img src="botanyfrenteblanca (10).jpeg" alt="Remera Botany Frente" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+                            <img src="botanyfrenteblanca (1).jpeg" alt="Remera Botany Frente" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+                            <img src="botanyfrenteblanca (6).jpeg" alt="Remera Botany Frente" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+                            <img src="botanyfrenteblanca (5).jpeg" alt="Remera Botany Detalle" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; flex-shrink: 0; scroll-snap-align: start; border-radius: 8px; background-color: #f8f9fa;">
+
+                        </div>
+                        <div style="font-size: 11px; color: #888; text-align: center; margin-top: 5px; font-family: sans-serif;">
+                            ← Desliza para ver más →
+                        </div>
+                    </div>
+                    <h3 style="text-align: center; margin-top: 15px;">REMERA BOTANY</h3>
+                    <p class="precio" style="text-align: center; font-size: 18px; color: #0046b5; font-weight: bold;">$750</p>
+                </a>
+                <button class="btn-comprar" style="width: 100%; display: block; background-color: #001f3f; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: auto;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Remera%20Botany', '_blank')">
+                    COMPRAR
+                </button>
+            </div>
+
+        </div> <!-- / .grid-productos -->
+    </main>
+
+
+    <!-- ========================================================== -->
+    <!-- SECCIONES DE DETALLE DETALLADO (ABAJO DEL GRID)            -->
+    <!-- ========================================================== -->
+<style>
+        option:disabled {
+            color: #a0a0a0;
+            background-color: #f5f5f5;
+        }
+    </style>
+
+<div id="seccion-charlote" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; font-family: sans-serif;">
+    
+    <h2 style="color: #001f3f; margin-bottom: 10px;">BOTELLA CHARLOTE 500ml</h2>
+    <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$650</p>
+    
+    <div style="margin-bottom: 25px;">
+        
+        <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 12px; background-color: #f9f9f9; display: flex; justify-content: center; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            
+            <button onclick="pasarFotoCharlote(-1)" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); background-color: #0567ca; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                &#10094;
+            </button>
+
+            <img id="foto-grande-charlote" src="charlote2.PNG" data-index="0" alt="Botella Charlote" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            
+            <button onclick="pasarFotoCharlote(1)" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background-color: #0b6ccd; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                &#10095;
+            </button>
+
+        </div>
+
+        <div id="bloque-miniaturas-charlote" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <img src="charlote2.PNG" alt="Vista 1" onclick="seleccionarFotoCharlote(0)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="110karen.PNG" alt="Vista 2" onclick="seleccionarFotoCharlote(1)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="charloterosa1.PNG" alt="Vista 3" onclick="seleccionarFotoCharlote(2)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="charloterosa1 (1).PNG" alt="Vista 4" onclick="seleccionarFotoCharlote(3)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="charloterosa2.PNG" alt="Vista 5" onclick="seleccionarFotoCharlote(4)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="charlotevioleta1.PNG" alt="Vista 6" onclick="seleccionarFotoCharlote(5)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="charlotevioleta2.PNG" alt="Vista 7" onclick="seleccionarFotoCharlote(6)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="amarilla1.PNG" alt="Vista 8" onclick="seleccionarFotoCharlote(7)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="amarilla2.PNG" alt="Vista 9" onclick="seleccionarFotoCharlote(8)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">  
+        </div>
+
+    </div>
+
+    <div style="margin-bottom: 30px; line-height: 1.6;">
+        <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+        <p style="color: #333333; margin: 0;">Hidratación con estilo. La Botella Charlote cuenta con una capacidad de 500ml, BPA free, doble pared de acero inoxidable de alta calidad con aislamiento al vacío que le permite conservar las bebidas frías por 24hs. Cuenta con doble tapa de rosca a prueba de fugas y correa de transporte. Diseño, calidad y color en cada detalle.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+        <select style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+            <option value="Amarillo">Amarillo</option>
+            <option value="Blanco">Blanco</option>
+            <option value="Rosa">Rosa</option>
+            <option value="Violeta">Violeta</option>
+            <option value="Negro" disabled style="color: #a0a0a0; background-color: #f5f5f5;">Negro (AGOTADO)</option>        
+            <option value="Menta" disabled style="color: #a0a0a0; background-color: #f5f5f5;">Menta (AGOTADO)</option> 
+        </select>
+    </div>
+
+    <div style="display: flex; gap: 15px;">
+        <button style="flex: 1; background-color: #023db4; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0033cc'" onmouseout="this.style.backgroundColor='#0055ff'" onclick="agregarAlCarrito('botellacharlote', 650, 'botellacharlote_color', 'botellacharlote_talle')">
+            AGREGAR AL CARRITO
+        </button>
+        <button style="flex: 1; background-color: #004e9c; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#001122'" onmouseout="this.style.backgroundColor='#001f3f'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Botella%20Charlote', '_blank')">
+            COMPRAR
+        </button>
+    </div>
+
+</div>
+
+<script>
+(function() {
+    var imagenesCharlote = [
+        "charlote2.PNG",
+        "110karen.PNG",
+        "charloterosa1.PNG",
+        "charloterosa1 (1).PNG",
+        "charloterosa2.PNG",
+        "charlotevioleta1.PNG",
+        "charlotevioleta2.PNG",
+        "amarilla1.PNG",
+        "amarilla2.PNG"
+    ];
+
+    window.pasarFotoCharlote = function(direccion) {
+        var vistaPrincipal = document.getElementById("foto-grande-charlote");
+        if (!vistaPrincipal) return;
+
+        var indice = parseInt(vistaPrincipal.getAttribute("data-index")) || 0;
+        indice += direccion;
+
+        if (indice >= imagenesCharlote.length) indice = 0;
+        if (indice < 0) indice = imagenesCharlote.length - 1;
+
+        actualizarComponentes(indice);
+    };
+
+    window.seleccionarFotoCharlote = function(indice) {
+        actualizarComponentes(indice);
+    };
+
+    function actualizarComponentes(indice) {
+        var vistaPrincipal = document.getElementById("foto-grande-charlote");
+        if (!vistaPrincipal) return;
+
+        // Cambia la imagen grande de forma exacta
+        vistaPrincipal.src = imagenesCharlote[indice];
+        vistaPrincipal.setAttribute("data-index", indice);
+
+        // Actualiza el recuadro visual de la miniatura activa por su número de orden
+        var bloqueThumbs = document.getElementById("bloque-miniaturas-charlote");
+        if (bloqueThumbs) {
+            var listaThumbs = bloqueThumbs.getElementsByTagName("img");
+            for (var i = 0; i < listaThumbs.length; i++) {
+                if (i === indice) {
+                    listaThumbs[i].style.border = "2px solid #001f3f";
+                } else {
+                    listaThumbs[i].style.border = "1px solid #ccc";
+                }
+            }
+        }
+    }
+})();
+</script>
+
+<div id="seccion-sport" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; font-family: sans-serif;">
+        
+        <h2 style="color: #001f3f; margin-bottom: 10px;">BOTELLA SPORT 750ml</h2>
+        <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$710</p>
+        
+        <div style="margin-bottom: 25px;">
+            
+            <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 12px; background-color: #f9f9f9; display: flex; justify-content: center; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                
+                <button onclick="pasarFotoSport(-1)" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); background-color: #0567c8; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                    &#10094;
+                </button>
+
+                <img id="foto-grande-sport" src="sport1.PNG" data-index="0" alt="Botella Sport Principal" style="max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; object-fit: contain;">
+                
+                <button onclick="pasarFotoSport(1)" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background-color: #0969c9; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                    &#10095;
+                </button>
+
+            </div>
+            
+            <div id="bloque-miniaturas-sport" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <img src="sportprincipal.png" alt="Azul" onclick="seleccionarFotoSport(0)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+                <img src="sport1.PNG" alt="Azul" onclick="seleccionarFotoSport(0)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+                <img src="sport2.PNG" alt="Negra" onclick="seleccionarFotoSport(1)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            </div>
+
+        </div>
+
+        <div style="margin-bottom: 30px; line-height: 1.6;">
+            <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+            <p style="color: #333333; margin: 0;"> Diseñada específicamente para quienes no se detienen, la Botella Térmica Sport está pensada para los fanáticos del deporte, el complemento definitivo para tu entrenamiento. Combinamos la máxima resistencia del acero inoxidable con un diseño pensado para rendir al máximo en cada gota. Fabricada para no sumar peso innecesario sus 750ml te brindan el volumen que necesitas, con doble capa de acero inoxidable de alta calidad, libre de BPN, garantiza durabilidad ante impactos y un rendimiento térmico de primer nivel, manteniendo las bebidas frias por hasta 24hs y las calientes por hasta 12hs. Cuenta con un pico deportivo anti-derrames, para que te hidrates con total seguirdad mientras te mueves, ya que fue diseñado para ofrecerte flujo constante sin fujas incluso en plena actividad.</p>
+        </div>
+<div style="margin-bottom: 25px;">
+    <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+    <select id="botellasport_color" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+        
+        <option value="Negro">Negro</option>
+        
+        <option value="Azul" disabled style="color: #a0a0a0; background-color: #f5f5f5;">Azul (AGOTADO)</option>
+        <option value="Amarillo" disabled style="color: #a0a0a0; background-color: #f5f5f5;">Amarillo (AGOTADO)</option>
+        <option value="Blanco" disabled style="color: #a0a0a0; background-color: #f5f5f5;">Blanco (AGOTADO)</option>
+        
+    </select>
+    <input type="hidden" id="botellasport_talle" value="Único">
+</div>
+        <div style="display: flex; gap: 15px;">
+            <button style="flex: 1; background-color: #0428cc; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#031e99'" onmouseout="this.style.backgroundColor='#0428cc'" onclick="agregarAlCarrito('BOTELLA SPORT 750ml', 710, 'botellasport_color', 'botellasport_talle')">
+                AGREGAR AL CARRITO
+            </button>
+            <button style="flex: 1; background-color: #032dd5; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0222a3'" onmouseout="this.style.backgroundColor='#032dd5'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Botella%20Sport', '_blank')">
+                COMPRAR
+            </button>
+        </div>
+    </div>
+
+    <script>
+(function() {
+    // Lista de imágenes corregida con la coma correspondiente
+    var imagenesSport = [
+        "sportprincipal.PNG",   // <-- Aquí estaba el error, ya tiene la coma
+        "sport1.PNG",
+        "sport2.PNG"
+    ];
+
+    window.pasarFotoSport = function(direccion) {
+        var vistaPrincipal = document.getElementById("foto-grande-sport");
+        if (!vistaPrincipal) return;
+
+        var indice = parseInt(vistaPrincipal.getAttribute("data-index")) || 0;
+        indice += direccion;
+
+        if (indice >= imagenesSport.length) indice = 0;
+        if (indice < 0) indice = imagenesSport.length - 1;
+
+        actualizarComponentesSport(indice);
+
+</script>
+
+<div id="seccion-horizon-classic" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; clear: both; overflow: hidden;">
+        
+    <h2 style="color: #001f3f; margin-bottom: 10px;">BOTELLA HORIZON CLASSIC 850ml</h2>
+    <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$790</p>
+    
+    <div style="width: 100%; margin-bottom: 25px; display: block;">
+        
+        <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); background-color: #f9f9f9; display: flex; justify-content: center; align-items: center;">
+            
+            <button onclick="moverFotoHorizonClassic(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); background-color: #054fc5; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#031e99'" onmouseout="this.style.backgroundColor='#054fc5'">
+                &#10094;
+            </button>
+
+            <img id="foto-principal-horizon-classic" src="IMG_5462.PNG" alt="Botella Horizon Classic Principal" style="max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; object-fit: contain;">
+            
+            <button onclick="moverFotoHorizonClassic(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background-color: #054fc5; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#031e99'" onmouseout="this.style.backgroundColor='#054fc5'">
+                &#10095;
+            </button>
+        </div>
+        
+        <div id="miniaturas-horizon-classic" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; width: 100%;">
+            <img src="horizonbeige1.PNG" alt="Vista 1" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="horizonbeige2.PNG" alt="Vista 2" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonbeige3.PNG" alt="Vista 3" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonceleste1.PNG" alt="Vista 4" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonceleste2.PNG" alt="Vista 5" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonceleste3.PNG" alt="Vista 6" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="HORIZONVERDE1.PNG" alt="Vista 7" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="HORIZONVERDE2.PNG" alt="Vista 8" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonverde3.PNG" alt="Vista 9" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonvioleta1.PNG" alt="Vista 10" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonvioleta2.PNG" alt="Vista 11" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonvioleta3.PNG" alt="Vista 12" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonnegra.PNG" alt="Vista 13" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="horizonnegra2.PNG" alt="Vista 14" onclick="cambiarFotoHorizonClassic(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+        </div>
+        
+    </div>
+
+    <div style="margin-bottom: 30px; line-height: 1.6; clear: both;">
+        <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+        <p>La Botella Horizon Classic es la combinación perfecta entre minimalismo, elegancia y funcionalidad que necesitas para tu día a día. Es la compañera ideal para quienes buscan practicidad sin perder el estilo, adaptandose a cualuier lugar y actividad, oficina, facultad, gimnasio o en cualuier actividad al aire libre. Cuenta con un diseño inteligente, que atiende a la estética y a la comodidad, su capacidad de 850ml ofrece el espacio suficiente para contar con una buena cantidad de liquido, mientras que por su tamaño es perfecra para llevar cómodamente en cualuier mochila o bolso, todo esto en un diseño limpio y sobrio que encaja perfectamente con cualuier estilo y ocasión. Con estructura 100% de acero inoxidable de buena calidad, libre de BPA, cuenta con tecnología de aislamiento de doble pared lo que permite mentener tus bebidas frías por hasta 24hs y calientes hasta por 12hs. Con tapa multifuncional de doble uso, disfruta de la versatilidad de su pico rebatible con sorbete interno integrado. Con un diseño robusto, 100% a base de acero inoxidable de alta calidad, cuenta con un diseño reforzado y resistente;cuenta con un asa metálica reforzada, pensada para brindarte un facil y comodo trasporte.</p>    
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+        <select id="botellahorizonclassic_color" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+            <option value="Beige">Beige</option>
+            <option value="Negro" disabled style="color: #999;">Negro (AGOTADO)</option>
+            <option value="Lila">Lila</option>
+            <option value="Menta">Menta</option>
+            <option value="Celeste">Celeste</option>
+        </select>
+    </div>
+    
+    <input type="hidden" id="botellahorizonclassic_talle" value="Único">
+
+    <div style="display: flex; gap: 15px;">
+        <button style="flex: 1; background-color: #054fc5; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#031e99'" onmouseout="this.style.backgroundColor='#054fc5'" onclick="agregarAlCarrito('Botella Horizon Classic 850ml', 790, 'botellahorizonclassic_color', 'botellahorizonclassic_talle')">
+            AGREGAR AL CARRITO
+        </button>
+        <button style="flex: 1; background-color: #024bca; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0222a3'" onmouseout="this.style.backgroundColor='#024bca'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Botella%20Horizon%20Classic', '_blank')">
+            COMPRAR
+        </button>
+    </div>
+</div>
+
+<script>
+    let indiceActualClassic = 0;
+
+    function cambiarFotoHorizonClassic(nuevaRuta) {
+        document.getElementById('foto-principal-horizon-classic').src = nuevaRuta;
+        const miniaturas = document.querySelectorAll('#miniaturas-horizon-classic img');
+        
+        miniaturas.forEach((img, index) => {
+            if(img.src === nuevaRuta) {
+                img.style.border = "2px solid #001f3f";
+                indiceActualClassic = index; 
+            } else {
+                img.style.border = "1px solid #ccc";
+            }
+        });
+    }
+
+    function moverFotoHorizonClassic(direccion) {
+        const miniaturas = document.querySelectorAll('#miniaturas-horizon-classic img');
+        
+        indiceActualClassic += direccion;
+        
+        if (indiceActualClassic >= miniaturas.length) {
+            indiceActualClassic = 0;
+        }
+        
+        if (indiceActualClassic < 0) {
+            indiceActualClassic = miniaturas.length - 1;
+        }
+        
+        cambiarFotoHorizonClassic(miniaturas[indiceActualClassic].src);
+    }
+</script>
+
+<div id="seccion-horizon-xl" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; clear: both; overflow: hidden;">
+        
+        <h2 style="color: #001f3f; margin-bottom: 10px;">BOTELLA HORIZON XL 1100ml</h2>
+        <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$860</p>
+        
+        <div style="width: 100%; margin-bottom: 25px; display: block;">
+            
+            <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); background-color: #f9f9f9; display: flex; justify-content: center; align-items: center;">
+                
+                <button onclick="moverFotoHorizonXL(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); background-color: #054fc5; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#031e99'" onmouseout="this.style.backgroundColor='#054fc5'">
+                    &#10094;
+                </button>
+
+                <img id="foto-principal-horizon-xl" src="IMG_5462.PNG" alt="Botella Horizon XL Principal" style="max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; object-fit: contain;">
+                
+                <button onclick="moverFotoHorizonXL(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background-color: #054fc5; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#031e99'" onmouseout="this.style.backgroundColor='#054fc5'">
+                    &#10095;
+                </button>
+            </div>
+            
+            <div id="miniaturas-horizon-xl" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; width: 100%;">
+                <img src="horizonbeige1.PNG" alt="Vista 1" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+                <img src="horizonbeige2.PNG" alt="Vista 2" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonbeige3.PNG" alt="Vista 3" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonceleste1.PNG" alt="Vista 4" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonceleste2.PNG" alt="Vista 5" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonceleste3.PNG" alt="Vista 6" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="HORIZONVERDE1.PNG" alt="Vista 7" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="HORIZONVERDE2.PNG" alt="Vista 8" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonverde3.PNG" alt="Vista 9" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonvioleta1.PNG" alt="Vista 10" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonvioleta2.PNG" alt="Vista 11" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonvioleta3.PNG" alt="Vista 12" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonnegra.PNG" alt="Vista 13" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+                <img src="horizonnegra2.PNG" alt="Vista 14" onclick="cambiarFotoHorizonXL(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            </div>
+            
+        </div>
+
+        <div style="margin-bottom: 30px; line-height: 1.6; clear: both;">
+            <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+            <p> Si te gusto la Botella Horizon Classic, ahora disfrutala en tamaño XL. Diseñada para cada momento y aventura, la Botella térmica Horizon XL cuenta con aislamiento de doble pared de acero inoxidable libre de BPA. Con una capacidad de 1100ml como pocas en el mercado, ideal para el gimnasio, oficina o comping. Gracias a su tecnología de aislamiento mantiene tus bebidas frías hasta por 24hs y calientes hasta por 12hs. Con tapa multifuncional de doble uso, disfruta de la versatilidad de su pico rebatible con sorbete interno integrado. Con un diseño robusto, 100% a base de acero inoxidable de alta calidad, cuenta con un diseño reforzado y resistente;cuenta con un asa metálica reforzada, pensada para brindarte un facil y comodo trasporte.</p>    
+        </div>
+
+        <div style="margin-bottom: 25px;">
+            <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+            <select id="botellahorizonxl_color" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+                <option value="Beige" disabled style="color: #999;">Beige (AGOTADO)</option>
+                <option value="Negro" disabled style="color: #999;">Negro (AGOTADO)</option>
+                <option value="Lila" disabled style="color: #999;">Lila (AGOTADO)</option>
+                <option value="Menta" disabled style="color: #999;">Menta (AGOTADO)</option>
+                <option value="Celeste" disabled style="color: #999;">Celeste (AGOTADO)</option>
+            </select>
+        </div>
+                
+        <input type="hidden" id="botellahorizonxl_talle" value="Único">
+
+        <div style="display: flex; gap: 15px;">
+            <button style="flex: 1; background-color: #054fc5; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#031e99'" onmouseout="this.style.backgroundColor='#054fc5'" onclick="agregarAlCarrito('Botella Horizon XL 1100ml', 860, 'botellahorizonxl_color', 'botellahorizonxl_talle')">
+                AGREGAR AL CARRITO
+            </button>
+            <button style="flex: 1; background-color: #024bca; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0222a3'" onmouseout="this.style.backgroundColor='#024bca'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Botella%20Horizon%20XL', '_blank')">
+                COMPRAR
+            </button>
+        </div>
+    </div>
+
+    <script>
+        let indiceActualXL = 0;
+
+        function cambiarFotoHorizonXL(nuevaRuta) {
+            document.getElementById('foto-principal-horizon-xl').src = nuevaRuta;
+            const miniaturas = document.querySelectorAll('#miniaturas-horizon-xl img');
+            
+            miniaturas.forEach((img, index) => {
+                if(img.src === nuevaRuta) {
+                    img.style.border = "2px solid #001f3f";
+                    indiceActualXL = index; 
+                } else {
+                    img.style.border = "1px solid #ccc";
+                }
+            });
+        }
+
+        function moverFotoHorizonXL(direccion) {
+            const miniaturas = document.querySelectorAll('#miniaturas-horizon-xl img');
+            
+            indiceActualXL += direccion;
+            
+            if (indiceActualXL >= miniaturas.length) {
+                indiceActualXL = 0;
+            }
+            
+            if (indiceActualXL < 0) {
+                indiceActualXL = miniaturas.length - 1;
+            }
+            
+            cambiarFotoHorizonXL(miniaturas[indiceActualXL].src);
+        }
+    </script>
+
+
+            <img id="foto-principal-knot" src="bufandas4.PNG" alt="Bufanda Knot & Co Principal" style="max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; object-fit: contain;">
+            
+            <button onclick="moverFotoKnot(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background-color: #031ae8; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0213b3'" onmouseout="this.style.backgroundColor='#031ae8'">
+                &#10095;
+            </button>
+        </div>
+        
+        <div id="miniaturas-knot" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; width: 100%;">
+            <img src="bufandas4.PNG" alt="Celeste" onclick="cambiarFotoKnot(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="CELESTE.PNG" alt="Celeste" onclick="cambiarFotoKnot(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="GRIS.PNG" alt="Gris" onclick="cambiarFotoKnot(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="MARRON.PNG" alt="Marron" onclick="cambiarFotoKnot(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="ROSADA2.PNG" alt="Rosa" onclick="cambiarFotoKnot(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+        </div>
+    </div>
+
+    <div style="margin-bottom: 30px; line-height: 1.6; clear: both;">
+        <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+        <p>Eleva tu estilo todos los días con la Bufanda Knot & Co. Diseñada para quienes buscan el equilibrio perfecto entre simpleza, comodidad y calidez. Esta pieza cuenta con un tejido premium extra suave y liviano. Un accesorio esencial, versátil y atemporal para completar cualquier look invernal, adaptandose a cualquier estilo.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+        <select id="bufandaknot_color" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+            <option value="Celeste">Celeste</option>
+            <option value="Gris">Gris</option>
+            <option value="Marrón">Marrón</option>
+            <option value="Rosa">Rosa</option>
+            <option value="Negro" disabled style="color: #999;">Negro (AGOTADO)</option>
+        </select>
+    </div>
+
+    <input type="hidden" id="bufandaknot_talle" value="Único">
+
+    <div style="display: flex; gap: 15px;">
+        <button style="flex: 1; background-color: #031ae8; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0213b3'" onmouseout="this.style.backgroundColor='#031ae8'" onclick="agregarAlCarrito('BUFANDA Knot & Co', 490, 'bufandaknot_color', 'bufandaknot_talle')">
+            AGREGAR AL CARRITO
+        </button>
+        <button style="flex: 1; background-color: #0644df; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0434ab'" onmouseout="this.style.backgroundColor='#0644df'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Bufanda%20Knot%20%26%20Co', '_blank')">
+            COMPRAR
+        </button>
+    </div>
+
+    <script>
+        let indiceActualKnot = 0;
+
+        function cambiarFotoKnot(nuevaRuta) {
+            document.getElementById('foto-principal-knot').src = nuevaRuta;
+            const miniaturas = document.querySelectorAll('#miniaturas-knot img');
+            
+            miniaturas.forEach((img, index) => {
+                if(img.src === nuevaRuta) {
+                    img.style.border = "2px solid #001f3f";
+                    indiceActualKnot = index; 
+                } else {
+                    img.style.border = "1px solid #ccc";
+                }
+            });
+        }
+
+        function moverFotoKnot(direccion) {
+            const miniaturas = document.querySelectorAll('#miniaturas-knot img');
+            
+            indiceActualKnot += direccion;
+            
+            if (indiceActualKnot >= miniaturas.length) {
+                indiceActualKnot = 0;
+            }
+            
+            if (indiceActualKnot < 0) {
+                indiceActualKnot = miniaturas.length - 1;
+            }
+            
+            cambiarFotoKnot(miniaturas[indiceActualKnot].src);
+        }
+    </script>
+</div>
+
+<!-- DETALLE: BUFANDA WRAP IT -->
+<div id="seccion-wrap" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; font-family: sans-serif; clear: both; overflow: hidden;">
+    <h2 style="color: #001f3f; margin-bottom: 10px;">BUFANDA Wrap It</h2>
+    <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$490</p>
+    
+    <div style="width: 100%; margin-bottom: 25px; display: block;">
+        
+        <!-- Contenedor de la foto principal con flechas -->
+        <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); background-color: #f9f9f9; display: flex; justify-content: center; align-items: center;">
+            
+            <!-- Flecha Izquierda -->
+            <button onclick="moverFotoWrap(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); background-color: #0748df; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0534a1'" onmouseout="this.style.backgroundColor='#0748df'">
+                &#10094;
+            </button>
+
+            <img id="foto-principal-wrap" src="bufandas2.PNG" alt="Bufanda Wrap It Principal" style="max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; object-fit: contain;">
+            
+            <!-- Flecha Derecha -->
+            <button onclick="moverFotoWrap(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background-color: #0748df; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0534a1'" onmouseout="this.style.backgroundColor='#0748df'">
+                &#10095;
+            </button>
+        </div>
+        
+        <!-- Contenedor de Miniaturas -->
+        <div id="miniaturas-wrap" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; width: 100%;">
+            <img src="bufandas2.PNG" alt="Rosa" onclick="cambiarFotoWrap(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="ROSA.PNG" alt="Rosa" onclick="cambiarFotoWrap(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="MENTA.PNG" alt="Menta" onclick="cambiarFotoWrap(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+        </div>
+    </div>
+
+    <div style="margin-bottom: 30px; line-height: 1.6; clear: both;">
+        <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+        <p>La bufanda Wrap It esta diseñada con un tejido de alta calidad con una textura premium que se caracteriza por su suavidad y su estetica. Creada con la premisa de unir calidez, comodidad y estilo en una sola pieza de 100% algodón. La Bufanda Wrap It pasa a ser tu complemento perfecto para este invierno, con un diseño elegante y atemporal, transforma los días frios en una experiencia de confort absoluto. </p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+        <select id="bufandawrapit_color" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+            <option value="Rosa">Rosa</option>
+            <option value="Verde Menta">Menta</option>
+        </select>
+    </div>
+
+    <input type="hidden" id="bufandawrapit_talle" value="Único">
+
+    <div style="display: flex; gap: 15px;">
+        <button style="flex: 1; background-color: #0748df; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0534a1'" onmouseout="this.style.backgroundColor='#0748df'" onclick="agregarAlCarrito('BUFANDA Wrap It', 490, 'bufandawrapit_color', 'bufandawrapit_talle')">
+            AGREGAR AL CARRITO
+        </button>
+        <button style="flex: 1; background-color: #033aed; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0227a3'" onmouseout="this.style.backgroundColor='#033aed'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Bufanda%20Wrap%20It', '_blank')">
+            COMPRAR
+        </button>
+    </div>
+
+    <script>
+        let indiceActualWrap = 0;
+
+        function cambiarFotoWrap(nuevaRuta) {
+            document.getElementById('foto-principal-wrap').src = nuevaRuta;
+            const miniaturas = document.querySelectorAll('#miniaturas-wrap img');
+            
+            miniaturas.forEach((img, index) => {
+                if(img.src === nuevaRuta) {
+                    img.style.border = "2px solid #001f3f";
+                    indiceActualWrap = index; 
+                } else {
+                    img.style.border = "1px solid #ccc";
+                }
+            });
+        }
+
+        function moverFotoWrap(direccion) {
+            const miniaturas = document.querySelectorAll('#miniaturas-wrap img');
+            
+            indiceActualWrap += direccion;
+            
+            if (indiceActualWrap >= miniaturas.length) {
+                indiceActualWrap = 0;
+            }
+            
+            if (indiceActualWrap < 0) {
+                indiceActualWrap = miniaturas.length - 1;
+            }
+            
+            cambiarFotoWrap(miniaturas[indiceActualWrap].src);
+        }
+    </script>
+</div>
+
+<!-- DETALLE: BUFANDA BLUE -->
+<div id="seccion-blue" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; font-family: sans-serif; clear: both; overflow: hidden;">
+    <h2 style="color: #001f3f; margin-bottom: 10px; text-transform: uppercase;">BUFANDA BLUE</h2>
+    <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$520</p>
+    
+    <div style="width: 100%; margin-bottom: 25px; display: block;">
+        
+        <!-- Contenedor de la foto principal con flechas -->
+        <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); background-color: #f9f9f9; display: flex; justify-content: center; align-items: center;">
+            
+            <!-- Flecha Izquierda -->
+            <button onclick="moverFotoBlue(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); background-color: #0810f5; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#050bb8'" onmouseout="this.style.backgroundColor='#0810f5'">
+                &#10094;
+            </button>
+
+            <img id="foto-principal-blue" src="BLUE2.PNG" alt="Bufanda BLUE Principal" style="max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; object-fit: contain;">
+            
+            <!-- Flecha Derecha -->
+            <button onclick="moverFotoBlue(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background-color: #0810f5; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; color: white; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#050bb8'" onmouseout="this.style.backgroundColor='#0810f5'">
+                &#10095;
+            </button>
+        </div>
+        
+        <!-- Contenedor de Miniaturas -->
+        <div id="miniaturas-blue" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; width: 100%;">
+            <img src="BLUE2.PNG" alt="Vista 1" onclick="cambiarFotoBlue(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="BLUE1.PNG" alt="Vista 2" onclick="cambiarFotoBlue(this.src)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+        </div>
+    </div>
+
+    <div style="margin-bottom: 30px; line-height: 1.6; clear: both;">
+        <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+        <p>La Bufanda BLUE captura la esencia misma de nuestra marca: una fusión de simplicidad, confort y estilo. Confeccionada con tejidos de alta calidad en tonos azul Oxford y beige, es la pieza clave para elevar tu look con un toque único y atemporal. Destaca por su calidad superior y diseño versátil, ideal para complementar cualquier estilo, ya que consigue un equilibrio perfecto entre lo clásico y lo moderno, se convierte en el complemento perfecto para quienes valoran la calidad.</p>
+    </div>
+
+    <input type="hidden" id="bufandablue_color" value="Azul">
+    <input type="hidden" id="bufandablue_talle" value="Único">
+
+    <div style="display: flex; gap: 15px;">
+        <button style="flex: 1; background-color: #0810f5; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#050bb8'" onmouseout="this.style.backgroundColor='#0810f5'" onclick="agregarAlCarrito('BUFANDA BLUE', 520, 'bufandablue_color', 'bufandablue_talle')">
+            AGREGAR AL CARRITO
+        </button>
+        <button style="flex: 1; background-color: rgb(4, 39, 233); color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='rgb(3, 30, 181)'" onmouseout="this.style.backgroundColor='rgb(4, 39, 233)'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Bufanda%20BLUE', '_blank')">
+            COMPRAR
+        </button>
+    </div>
+</div>
+
+<!-- ========================================================== -->
+<!-- SECCIONES DE DETALLE DETALLADO: REMERAS                    -->
+<!-- ========================================================== -->
+
+<div id="seccion-remera-rose" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; font-family: sans-serif;">
+    
+    <h2 style="color: #001f3f; margin-bottom: 10px;">REMERA ROSÉ</h2>
+    <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$790</p>
+    
+    <div style="margin-bottom: 25px;">
+        
+        <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 12px; background-color: #f9f9f9; display: flex; justify-content: center; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+   
+            <button onclick="flechaRoseNueva(-1)" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); background-color: #001f3f; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                &#10094;
+            </button>
+
+            <img id="imagen-principal-rose-nueva" src="botanyfrenteblanca (2).jpeg" data-index="0" alt="Remera Rosé" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            
+            <button onclick="flechaRoseNueva(1)" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background-color: #001f3f; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                &#10095;
+            </button>
+
+        </div>
+
+        <div id="miniaturas-rose-nuevas" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <img src="botanyfrenteblanca (2).jpeg" alt="Vista 1" onclick="cambiarMiniaturaNueva(0)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="espalda2.PNG" alt="Vista 2" onclick="cambiarMiniaturaNueva(1)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">            
+            <img src="botanyfrenteblanca (4).jpeg" alt="Vista 3" onclick="cambiarMiniaturaNueva(2)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="espalda1.PNG" alt="Vista 4" onclick="cambiarMiniaturaNueva(3)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">            
+            <img src="botanyfrenteblanca (3).jpeg" alt="Vista 5" onclick="cambiarMiniaturaNueva(4)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="espalda3.PNG" alt="Vista 6" onclick="cambiarMiniaturaNueva(5)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="botanyfrenteblanca (7).jpeg" alt="Vista 7" onclick="cambiarMiniaturaNueva(6)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="espalda4.PNG" alt="Vista 8" onclick="cambiarMiniaturaNueva(7)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+        </div>
+
+    </div>
+
+    <div style="margin-bottom: 30px; line-height: 1.6;">
+        <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+        <p style="color: #333333; margin: 0;">La Remera Rosé no es solo una prenda, es una manifestación de estilo clasico y minimalista, que busca potenciar el autocuidado. Con la delicadeza de sus trazos y la suavidad de su tono, su diseño busca recordar la importancia de validar el tiempo y el espacio, priorizando el bienestar, para florecer. Bajo este concepto esta prenda te invita a habitar tu propia calma y dar lugar al florecimiento personal. Confeccionada en %100 algodón premium, cuenta con un calce comodo y ligeo que se ajusta a cualquier tipo de cuerpo. Una pieza que te invita a ser.</p>
+    </div>
+
+    <div style="display: flex; gap: 15px; margin-bottom: 25px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 150px;">
+            <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+            <select id="remera_rose_color" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; background-color: #ffffff; cursor: pointer;">
+                <option value="Blanco">Blanco</option>
+                <option value="Arena">Arena</option>
+                <option value="Rosa">Rosa</option>
+                <option value="Celeste">Celeste</option>   
+            </select>
+        </div>
+        <div style="flex: 1; min-width: 150px;">
+            <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Talle:</h4>
+            <select id="remera_rose_talle" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; background-color: #ffffff; cursor: pointer;">
+                <option value="S">S</option>
+                <option value="M">M</option>
+            </select>
+        </div>
+    </div>
+
+    <div style="display: flex; gap: 15px;">
+        <button style="flex: 1; background-color: #001f3f; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onclick="agregarAlCarrito('remerarose', 790, 'remera_rose_color', 'remera_rose_talle')">AGREGAR AL CARRITO</button>
+        <button style="flex: 1; background-color: #001f3f; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Remera%20Rosé', '_blank')">COMPRAR</button>
+    </div>
+</div>
+
+<script>
+    var listaFotosNuevas = [
+        "botanyfrenteblanca (2).jpeg",
+        "espalda2.PNG",
+        "botanyfrenteblanca (4).jpeg",
+        "espalda1.PNG",
+        "botanyfrenteblanca (3).jpeg",
+        "espalda3.PNG",
+        "botanyfrenteblanca (7).jpeg",
+        "espalda4.PNG"
+    ];
+
+    function flechaRoseNueva(direccion) {
+        var img = document.getElementById('imagen-principal-rose-nueva');
+        if (!img) return;
+        
+        var indexActual = parseInt(img.getAttribute('data-index')) || 0;
+        var nuevoIndex = indexActual + direccion;
+        
+        if (nuevoIndex >= listaFotosNuevas.length) nuevoIndex = 0;
+        if (nuevoIndex < 0) nuevoIndex = listaFotosNuevas.length - 1;
+        
+        cambiarMiniaturaNueva(nuevoIndex);
+    }
+
+    function cambiarMiniaturaNueva(index) {
+        var img = document.getElementById('imagen-principal-rose-nueva');
+        if (img) {
+            img.src = listaFotosNuevas[index];
+            img.setAttribute('data-index', index);
+        }
+        
+        var contenedor = document.getElementById('miniaturas-rose-nuevas');
+        if (contenedor) {
+            var thumbs = contenedor.getElementsByTagName('img');
+            for (var i = 0; i < thumbs.length; i++) {
+                if (thumbs[i]) {
+                    thumbs[i].style.border = (i === index) ? "2px solid #001f3f" : "1px solid #ccc";
+                }
+            }
+        }
+    }
+</script>
+
+<!-- ========================================================== -->
+<!-- SECCIÓN EXCLUSIVA: REMERA BOTANY (ESTRUCTURA CORREGIDA)    -->
+<!-- ========================================================== -->
+<div id="seccion-remera-botany" style="padding: 40px 20px; margin-top: 60px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin-left: auto; margin-right: auto; font-family: sans-serif;">
+    
+    <h2 style="color: #001f3f; margin-bottom: 10px;">REMERA BOTANY</h2>
+    <p style="font-size: 24px; color: #001f3f; font-weight: bold; margin-bottom: 20px;">$750</p>
+    
+    <div style="margin-bottom: 25px;">
+        
+        <!-- Contenedor Foto Grande -->
+        <div style="position: relative; width: 100%; height: 450px; overflow: hidden; border-radius: 8px; margin-bottom: 12px; background-color: #f9f9f9; display: flex; justify-content: center; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            
+            <button onclick="flechaBotanyNueva(-1)" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); background-color: #001f3f; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                &#10094;
+            </button>
+
+            <!-- Imagen inicial -->
+            <img id="imagen-principal-botany-nueva" src="botanyfrenteblanca (1).jpeg" data-index="0" alt="Remera Botany" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            
+            <button onclick="flechaBotanyNueva(1)" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background-color: #001f3f; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 10; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'">
+                &#10095;
+            </button>
+
+        </div>
+
+        <!-- Bloque de Miniaturas -->
+        <div id="miniaturas-botany-nuevas" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <img src="botanyfrenteblanca (1).jpeg" alt="Vista 1" onclick="cambiarMiniaturaBotanyNueva(0)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 2px solid #001f3f; transition: all 0.2s;">
+            <img src="espalda5.PNG" alt="Vista 2" onclick="cambiarMiniaturaBotanyNueva(1)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="botanyfrenteblanca (6).jpeg" alt="Vista 3" onclick="cambiarMiniaturaBotanyNueva(2)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="espalda6.PNG" alt="Vista 4" onclick="cambiarMiniaturaBotanyNueva(3)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+            <img src="botanyfrenteblanca (5).jpeg" alt="Vista 5" onclick="cambiarMiniaturaBotanyNueva(4)" style="width: 70px; height: 70px; border-radius: 6px; cursor: pointer; object-fit: contain; background-color: #f9f9f9; border: 1px solid #ccc; transition: all 0.2s;">
+        </div>
+
+    </div>
+
+    <!-- Descripción del producto -->
+    <div style="margin-bottom: 30px; line-height: 1.6;">
+        <h4 style="color: #001f3f; margin-bottom: 5px;">Características:</h4>
+        <p style="color: #333333; margin: 0;">Inspirada en elementos orgánicos y urbanos, la Remera Botany es más que una prenda, es un recordatorio de nuestra conexión con lo natural. Inspirada en la verde arquitectura de la naturaleza, su diseño celebra a la botánica como símbolo de conexión y crecimineto. Confeccionada en %100 algodón premium, tiene una estructura liviana y un calce adaptable. Ideal para quienes buscan una prenda con propósito, confort y estilo propio.</p>
+    </div>
+
+    <!-- Selectores de Opciones -->
+    <div style="display: flex; gap: 15px; margin-bottom: 25px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 150px;">
+            <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Color:</h4>
+            <select id="remera_botany_color" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+                <option value="Blanco">Blanco</option>
+                <option value="Oliva">Oliva</option>
+                <option value="Tierra">Tierra</option>       
+                <option value="Arena" disabled>Arena (AGOTADO)</option>
+            </select>
+        </div>
+        <div style="flex: 1; min-width: 150px;">
+            <h4 style="color: #001f3f; margin-bottom: 8px; font-size: 16px;">Seleccionar Talle:</h4>
+            <select id="remera_botany_talle" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 5px; font-size: 15px; color: #333333; background-color: #ffffff; cursor: pointer;">
+                <option value="M">M</option>
+                <option value="L">L</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Botones de compra -->
+    <div style="display: flex; gap: 15px;">
+        <button style="flex: 1; background-color: #001f3f; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'" onclick="agregarAlCarrito('remerabotany', 750, 'remera_botany_color', 'remera_botany_talle')">
+            AGREGAR AL CARRITO
+        </button>
+        <button style="flex: 1; background-color: #001f3f; color: white; padding: 15px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#0055ff'" onmouseout="this.style.backgroundColor='#001f3f'" onclick="window.open('https://api.whatsapp.com/send?phone=59892305847&text=Hola!%20Me%20interesa%20comprar%20la%20Remera%20Botany', '_blank')">
+            COMPRAR
+        </button>
+    </div>
+</div>
+
+<!-- SCRIPT BOTANY COMPLETAMENTE INDEPENDIENTE -->
+<script>
+    var listaFotosBotanyNuevas = [
+        "botanyfrenteblanca (1).jpeg",
+        "espalda5.PNG",
+        "botanyfrenteblanca (6).jpeg",
+        "espalda6.PNG",
+        "botanyfrenteblanca (5).jpeg"
+    ];
+
+    function flechaBotanyNueva(direccion) {
+        var img = document.getElementById('imagen-principal-botany-nueva');
+        if (!img) return;
+        
+        var indexActual = parseInt(img.getAttribute('data-index')) || 0;
+        var nuevoIndex = indexActual + direccion;
+        
+        if (nuevoIndex >= listaFotosBotanyNuevas.length) nuevoIndex = 0;
+        if (nuevoIndex < 0) nuevoIndex = listaFotosBotanyNuevas.length - 1;
+        
+        cambiarMiniaturaBotanyNueva(nuevoIndex);
+    }
+
+    function cambiarMiniaturaBotanyNueva(index) {
+        var img = document.getElementById('imagen-principal-botany-nueva');
+        if (img) {
+            img.src = listaFotosBotanyNuevas[index];
+            img.setAttribute('data-index', index);
+        }
+        
+        var contenedor = document.getElementById('miniaturas-botany-nuevas');
+        if (contenedor) {
+            var thumbs = contenedor.getElementsByTagName('img');
+            for (var i = 0; i < thumbs.length; i++) {
+                if (thumbs[i]) {
+                    thumbs[i].style.border = (i === index) ? "2px solid #001f3f" : "1px solid #ccc";
+                }
+            }
+        }
+    }
+</script>
+
+<!-- FOOTER ORIGINAL INTACTO -->
+<div style="text-align: center; margin-top: 80px; margin-bottom: 40px; color: #666;">
+    <p><strong>BLUE STORE</strong> - Indumentaria exclusiva diseñada para todos</p>
+    <p> @bluestoreuy</p>
+    <p> Uruguay 🇺🇾</p>
+</div>
+ 
+<!-- PANEL LATERAL DEL CARRITO (FLOTANTE) -->
+<div id="panel-carrito" style="position: fixed; top: 0; right: -400px; width: 350px; height: 100%; background-color: #ffffff; box-shadow: -5px 0 15px rgba(0,0,0,0.1); z-index: 1000; transition: right 0.3s ease; display: flex; flex-direction: column; font-family: sans-serif;">
+    <div style="padding: 20px; background-color: #001f3f; color: white; display: flex; justify-content: space-between; align-items: center;">
+        <h3 style="margin: 0; font-size: 18px;">Tu Carrito</h3>
+        <span onclick="cerrarPanelCarrito()" style="cursor: pointer; font-size: 24px; font-weight: bold;">&times;</span>
+    </div>
+
+    <div id="contenedor-items-carrito" style="padding: 20px; flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 15px;"></div>
+
+    <div style="padding: 20px; border-top: 1px solid #eeeeee; background-color: #f8f9fa;">
+        <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; color: #001f3f; margin-bottom: 15px;">
+            <span>Total:</span>
+            <span id="total-carrito">$0</span>
+        </div>
+        <button style="width: 100%; background-color: #031cbe; color: white; padding: 12px 0; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px;" onclick="enviarPedidoWhatsApp()">
+            💬 ENVIAR PEDIDO POR WHATSAPP
+        </button>
+    </div>
+</div>
+
+<!-- SCRIPT DEL CARRITO DE COMPRAS -->
+<script>
+    let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+    function agregarAlCarrito(nombreProducto, precio, idSelectColor, idSelectTalle) {
+        let colorElegido = "Único";
+        let talleElegido = "Único";
+
+        const elColor = document.getElementById(idSelectColor);
+        const elTalle = document.getElementById(idSelectTalle);
+
+        if (elColor) colorElegido = elColor.value;
+        if (elTalle) talleElegido = elTalle.value;
+
+        const productoItem = {
+            id: Date.now(),
+            nombre: nombreProducto,
+            precio: precio,
+            color: colorElegido,
+            talle: talleElegido,
+            cantidad: 1
+        };
+
+        const productoExistente = carrito.find(item => 
+            item.nombre === productoItem.nombre && 
+            item.color === productoItem.color && 
+            item.talle === productoItem.talle
+        );
+
+        if (productoExistente) {
+            productoExistente.cantidad += 1;
+        } else {
+            carrito.push(productoItem);
+        }
+
+        localStorage.setItem('carrito', JSON.stringify(carrito));
+        actualizarPantallaCarrito();
+
+        alert(`¡Agregado al carrito!\n\n🛍️ ${productoItem.nombre}\n🎨 Color: ${productoItem.color}\n📏 Talle: ${productoItem.talle}\n💵 Precio: $${productoItem.precio}`);
+    }
+
+    function abrirPanelCarrito() {
+        actualizarPantallaCarrito();
+        document.getElementById('panel-carrito').style.right = '0';
+    }
+
+    function cerrarPanelCarrito() {
+        document.getElementById('panel-carrito').style.right = '-400px';
+    }
+
+    function eliminarItem(idItem) {
+        carrito = carrito.filter(item => item.id !== idItem);
+        localStorage.setItem('carrito', JSON.stringify(carrito));
+        actualizarPantallaCarrito();
+    }
+
+    function actualizarPantallaCarrito() {
+        const contenedor = document.getElementById('contenedor-items-carrito');
+        const contenedorTotal = document.getElementById('total-carrito');
+        
+        contenedor.innerHTML = '';
+        
+        if (carrito.length === 0) {
+            contenedor.innerHTML = '<p style="color: #888; text-align: center; margin-top: 30px;">Tu carrito está vacío.</p>';
+            contenedorTotal.innerText = '$0';
+            return;
+        }
+
+        let total = 0;
+
+        carrito.forEach(item => {
+            total += item.precio * item.cantidad;
+
+            const itemHtml = `
+                <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0; padding-bottom: 10px;">
+                    <div>
+                        <h5 style="margin: 0 0 4px 0; color: #001f3f; font-size: 14px;">${item.nombre}</h5>
+                        <p style="margin: 0; font-size: 12px; color: #666;">C: ${item.color} | T: ${item.talle}</p>
+                        <p style="margin: 4px 0 0 0; font-size: 13px; font-weight: bold; color: #333;">${item.cantidad} x $${item.precio}</p>
+                    </div>
+                    <span onclick="eliminarItem(${item.id})" style="color: #ff4d4d; cursor: pointer; font-weight: bold; font-size: 16px; padding: 5px;">&times;</span>
+                </div>
+            `;
+            contenedor.innerHTML += itemHtml;
+        });
+
+        contenedorTotal.innerText = '$' + total;
+    }
+
+    function enviarPedidoWhatsApp() {
+        if (carrito.length === 0) {
+            alert("Tu carrito está vacío");
+            return;
+        }
+
+        let mensaje = "Hola Blue Store! Me interesa comprar los siguientes productos:\n\n";
+        let total = 0;
+
+        carrito.forEach(item => {
+            mensaje += `- ${item.nombre} (Color: ${item.color}, Talle: ${item.talle}) x${item.cantidad} -> $${item.precio * item.cantidad}\n`;
+            total += item.precio * item.cantidad;
+        });
+
+        mensaje += `\n*Total estimado: $${total}*`;
+        
+        const url = `https://api.whatsapp.com/send?phone=59892305847&text=${encodeURIComponent(mensaje)}`;
+        window.open(url, '_blank');
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+        const barra = document.getElementById("barra-carrito");
+        if (barra) {
+            barra.style.cursor = "pointer";
+            barra.addEventListener("click", abrirPanelCarrito);
+        }
+    });
+</script>
+
+<div id="barra-carrito-prueba" onclick="abrirPanelCarrito()" style="position: fixed; bottom: 30px; right: 30px; background-color: #031cbe; color: white; padding: 15px 25px; border-radius: 50px; cursor: pointer; z-index: 9999; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.2); font-family: sans-serif;">
+    🛒 Ver mi Carrito
+</div>
+
+<!-- BOTONES FLOTANTES IZQUIERDOS -->
+<div style="position: fixed; bottom: 30px; left: 30px; display: flex; flex-direction: column; gap: 15px; z-index: 9999;">
+    <!-- Botón de Guía de Talles (Regla) -->
+    <div onclick="abrirGuiaTalles()" style="width: 55px; height: 55px; background-color: #001f3f; border-radius: 50%; display: flex; justify-content: center; align-items: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: transform 0.2s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" title="Guía de Talles">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 19L19 5"></path>
+            <path d="M7 13l1.5 1.5"></path>
+            <path d="M9 11l1.5 1.5"></path>
+            <path d="M11 9l1.5 1.5"></path>
+            <path d="M13 7l1.5 1.5"></path>
+            <path d="M15 5l1.5 1.5"></path>
+        </svg>
+    </div>
+
+    <!-- Botón de WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=59892305847&text=Hola%20Blue%20Store!%20Tengo%20una%20duda%20sobre%20un%20producto." target="_blank" style="width: 55px; height: 55px; background-color: #25D366; border-radius: 50%; display: flex; justify-content: center; align-items: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: transform 0.2s ease; text-decoration: none;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" title="Consultas por WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#ffffff">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.4 0 11.986 0c3.193.001 6.195 1.244 8.454 3.505 2.26 2.26 3.5 5.264 3.498 8.457-.004 6.654-5.34 12-11.927 12h-.007c-2.014-.001-3.992-.508-5.741-1.472L0 24zm6.59-4.846c1.666.988 3.31 1.492 5.33 1.493 5.405 0 9.802-4.382 9.805-9.767.002-2.61-1.012-5.064-2.857-6.91-1.846-1.847-4.303-2.86-6.91-2.861-5.41 0-9.81 4.384-9.813 9.77-.001 2.06.547 3.665 1.482 5.26L2.512 21.13l4.135-1.976zm11.758-6.84c-.328-.164-1.94-.957-2.242-1.067-.302-.11-.522-.164-.742.164-.22.328-.85 1.067-1.041 1.286-.192.219-.384.246-.712.082-1.348-.674-2.214-1.181-3.1-2.704-.233-.4-.233-.655-.069-.82.148-.148.328-.383.493-.574.164-.192.22-.328.329-.547.11-.219.055-.411-.028-.574-.082-.164-.742-1.79-.984-2.373-.245-.584-.496-.504-.683-.513-.175-.01-.376-.01-.577-.01-.2 0-.527.075-.802.376-.275.3-.1.742 1.043.99 1.317.219 2.053.86 3.012 1.833.914.926 1.22 2.127.83 3.228-.39 1.1-.302 1.884-.302 1.884s-.043.438.163.63c.206.192.548.164.712.082z"/>
+        </svg>
+    </a>
+</div>
+
+<!-- VENTANA EMERGENTE (MODAL) DE TALLES -->
+<div id="modal-talles" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.6); z-index: 100000; display: none; justify-content: center; align-items: center; opacity: 0; transition: opacity 0.3s ease;">
+    <div style="background-color: #ffffff; padding: 25px; border-radius: 12px; max-width: 600px; width: 95%; position: relative; box-shadow: 0 5px 25px rgba(0,0,0,0.3); text-align: center; font-family: sans-serif;">
+        <span onclick="cerrarGuiaTalles()" style="position: absolute; top: 12px; right: 18px; font-size: 28px; font-weight: bold; color: #888; cursor: pointer;">&times;</span>
+        <h3 style="margin-top: 0; color: #001f3f; margin-bottom: 20px;">Guía de Talles</h3>
+        <img id="imagen-tabla-talles" src="image_8ff61d.jpg" alt="Tabla de talles original" style="width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto;">
+        <p style="font-size: 13px; color: #666; margin-top: 15px;">Elige tu variante o color preferido antes de agregar al carrito.</p>
+    </div>
+</div>
+
+</script>

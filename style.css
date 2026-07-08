@@ -1,0 +1,328 @@
+/* GENERAL */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    /* El fondo con la marca de agua va aquí dentro */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.93), rgba(255, 255, 255, 0.93)), url('BLUE-ETIQUETA PAPEL LARGA.png');
+    
+    background-size: 500px;
+    background-repeat: repeat; 
+    background-attachment: fixed;
+    color: #333333;
+    scroll-behavior: smooth;
+}
+    
+    /* El truco mágico: una capa blanca con 93% de opacidad sobre el patrón de la marca */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.93), rgba(255, 255, 255, 0.93)), url('BLUE-ETIQUETA PAPEL LARGA.jpg');
+    
+    /* Como es un patrón repetitivo texturizado, dejamos que actúe de fondo continuo */
+    background-size: 500px; /* Controla el tamaño del patrón (puedes bajarlo a 400px si lo quieres más chico) */
+    background-repeat: repeat; 
+    background-attachment: fixed; /* Hace que el fondo se quede quieto y la página deslice encima con elegancia */
+    
+    color: #333333;
+    scroll-behavior: smooth;
+
+/* NAVBAR Y CARRITO */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #001f3f;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.cart-icon {
+    color: #ffffff;
+    font-size: 1.3rem;
+    cursor: pointer;
+    background-color: #0052cc;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+#cart-count {
+    color: #00d2ff;
+    margin-left: 5px;
+}
+
+/* HERO SECTION */
+.hero-section {
+    background: linear-gradient(rgba(0, 31, 63, 0.7), rgba(0, 82, 204, 0.7)), linear-gradient(135deg, #001f3f 0%, #0052cc 100%);
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin: 0 0 10px 0;
+    letter-spacing: 4px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+}
+
+/* BOTÓN NUEVA COLECCIÓN */
+.btn-nueva-coleccion {
+    display: inline-block;
+    background-color: #00d2ff;
+    color: #001f3f;
+    text-decoration: none;
+    padding: 12px 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.btn-nueva-coleccion:hover {
+    background-color: #ffffff;
+}
+
+/* BOTÓN DE CONDUCCIÓN CENTRAL */
+.menu-central-container {
+    display: flex;
+    justify-content: center;
+    margin-top: -25px; /* Hace que flote sobre el Hero */
+    position: relative;
+    z-index: 10;
+}
+
+.menu-central {
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    border-radius: 50px;
+    display: flex;
+    padding: 8px;
+    gap: 10px;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: #001f3f;
+    padding: 10px 25px;
+    font-weight: bold;
+    border-radius: 40px;
+    transition: all 0.3s;
+}
+
+.menu-item:hover, .menu-item.active {
+    background-color: #0052cc;
+    color: #ffffff;
+}
+
+/* SECCIÓN MÁS VENDIDOS */
+.productos-section {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.productos-section h2 {
+    font-size: 2.2rem;
+    color: #001f3f;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.grid-productos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* TARJETAS DE PRODUCTO */
+.tarjeta-producto {
+    background-color: #ffffff;
+    border: 1px solid #eef2f5;
+    border-radius: 12px;
+    width: 260px;
+    padding: 25px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    transition: transform 0.3s;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+}
+
+.badge-nuevo {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #001f3f;
+    color: #00d2ff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.img-simulada {
+/* CONTENEDOR DE IMAGEN MINIMALISTA */
+.imagen-contenedor {
+    background-color: #f8f9fa; /* Fondo gris ultra claro texturizado */
+    border: 1px solid #e9ecef; /* Borde casi invisible */
+    height: 300px; /* <--- CAMBIADO ACÁ DE 220px A 300px PARA HACERLAS UN POQUITO MÁS GRANDES */
+    border-radius: 4px; /* Esquinas apenas curvas para verse más neto */
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+/* Texto interno sutil en lugar del emoji */
+.foto-placeholder {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #a0aab2;
+    font-weight: 500;
+}
+
+/* Efecto elegante: al pasar el mouse por la tarjeta, el fondo de la foto se oscurece un poquito */
+.tarjeta-producto:hover .imagen-contenedor {
+    background-color: #f1f3f5;
+}
+
+/* Ajuste fino a las tarjetas */
+.tarjeta-producto {
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 6px; /* Bordes más rectos = más sofisticación */
+    width: 260px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s ease;
+}
+
+/* Cambiar el badge a algo más fino */
+.badge-nuevo {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    background-color: #001f3f;
+    color: #ffffff;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    border-radius: 2px;
+}
+}
+
+.tarjeta-producto h3 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+    color: #001f3f;
+}
+
+.precio {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0052cc;
+    margin: 10px 0 20px 0;
+}
+
+/* BOTÓN AGREGAR */
+.btn-agregar {
+    background-color: #001f3f;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-agregar:hover {
+    background-color: #0052cc;
+}
+
+/* FOOTER */
+footer {
+    background-color: #f4f7f9;
+    padding: 40px 20px;
+    text-align: center;
+    color: #666;
+    margin-top: 100px;
+    border-top: 1px solid #eef2f5;
+}/* CONTADOR DE VISITAS DIARIO */
+.contador-visitas-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px; /* Separación sutil debajo del menú central */
+}
+
+.contador-texto {
+    font-size: 0.8rem; /* Tamaño de letra pequeño */
+    color: #666666; /* Gris discreto */
+    background-color: #f8f9fa; /* Fondo muy suave */
+    padding: 5px 15px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    border: 1px solid #eaeaea;
+    font-weight: 500;
+}
+
+#numero-visitas {
+    font-weight: bold;
+    color: #0052cc; /* Resaltamos el número en el azul de tu marca */
+}/* DISEÑO ADICIONAL PARA LA CABECERA DEL CATÁLOGO */
+.catalogo-header {
+    .catalogo-header {
+    background-color: #004dc5; /* Este es el azul real de tu index */
+    padding: 80px 20px 60px 20px; /* Le damos más altura arriba para igualar al inicio */
+    text-align: center;
+}
+    color: #ffffff;
+    border-bottom: 2px solid #0052cc;
+}
+
+.catalogo-header h1 {
+    font-size: 2.5rem;
+    margin: 0 0 10px 0;
+    letter-spacing: 3px;
+}
+
+.catalogo-header p {
+    font-size: 1rem;
+    color: #a0aab2;
+    margin: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
